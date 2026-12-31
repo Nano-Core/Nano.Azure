@@ -107,6 +107,7 @@ jobs:
         if: github.ref == 'refs/heads/main'
         uses: ncipollo/release-action@v1
         with:
+          immutableCreate: true
           tag: v${{ env.VERSION }}
           name: "Release ${{ env.VERSION }}"
           body: |
